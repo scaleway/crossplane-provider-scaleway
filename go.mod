@@ -12,10 +12,10 @@ require (
 	github.com/scaleway/scaleway-sdk-go v1.41.0
 	golang.org/x/text v0.44.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/api v0.35.4
+	k8s.io/api v0.37.3
 	k8s.io/apiextensions-apiserver v0.35.4
 	k8s.io/apimachinery v0.37.3
-	k8s.io/client-go v0.35.4
+	k8s.io/client-go v0.37.3
 	sigs.k8s.io/controller-runtime v0.22.0
 	sigs.k8s.io/controller-tools v0.20.1
 )
