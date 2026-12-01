@@ -151,6 +151,10 @@ type SnapshotObservation struct {
 	// The Scaleway Resource Name (SRN) of the snapshot
 	Srn *string `json:"srn,omitempty" tf:"srn,omitempty"`
 
+	// The current status of the snapshot (available, in_use, error, ...).
+	// The current status of the snapshot (available, in_use, error, ...)
+	Status *string `json:"status,omitempty" tf:"status,omitempty"`
+
 	// A list of tags to apply to the snapshot.
 	// The tags associated with the snapshot
 	Tags []*string `json:"tags,omitempty" tf:"tags,omitempty"`

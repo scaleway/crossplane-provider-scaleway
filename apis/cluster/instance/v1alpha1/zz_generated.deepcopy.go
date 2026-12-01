@@ -879,6 +879,11 @@ func (in *InboundRuleInitParameters) DeepCopyInto(out *InboundRuleInitParameters
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -922,6 +927,11 @@ func (in *InboundRuleObservation) DeepCopyInto(out *InboundRuleObservation) {
 	if in.PortRange != nil {
 		in, out := &in.PortRange, &out.PortRange
 		*out = new(string)
+		**out = **in
+	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
 		**out = **in
 	}
 	if in.Protocol != nil {
@@ -969,6 +979,11 @@ func (in *InboundRuleParameters) DeepCopyInto(out *InboundRuleParameters) {
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -1012,6 +1027,11 @@ func (in *OutboundRuleInitParameters) DeepCopyInto(out *OutboundRuleInitParamete
 	if in.PortRange != nil {
 		in, out := &in.PortRange, &out.PortRange
 		*out = new(string)
+		**out = **in
+	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
 		**out = **in
 	}
 	if in.Protocol != nil {
@@ -1059,6 +1079,11 @@ func (in *OutboundRuleObservation) DeepCopyInto(out *OutboundRuleObservation) {
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -1102,6 +1127,11 @@ func (in *OutboundRuleParameters) DeepCopyInto(out *OutboundRuleParameters) {
 	if in.PortRange != nil {
 		in, out := &in.PortRange, &out.PortRange
 		*out = new(string)
+		**out = **in
+	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
 		**out = **in
 	}
 	if in.Protocol != nil {
@@ -2471,6 +2501,11 @@ func (in *SecurityGroupRuleInboundRuleInitParameters) DeepCopyInto(out *Security
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -2516,6 +2551,11 @@ func (in *SecurityGroupRuleInboundRuleObservation) DeepCopyInto(out *SecurityGro
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -2559,6 +2599,11 @@ func (in *SecurityGroupRuleInboundRuleParameters) DeepCopyInto(out *SecurityGrou
 	if in.PortRange != nil {
 		in, out := &in.PortRange, &out.PortRange
 		*out = new(string)
+		**out = **in
+	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
 		**out = **in
 	}
 	if in.Protocol != nil {
@@ -2721,6 +2766,11 @@ func (in *SecurityGroupRuleOutboundRuleInitParameters) DeepCopyInto(out *Securit
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -2766,6 +2816,11 @@ func (in *SecurityGroupRuleOutboundRuleObservation) DeepCopyInto(out *SecurityGr
 		*out = new(string)
 		**out = **in
 	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
+		**out = **in
+	}
 	if in.Protocol != nil {
 		in, out := &in.Protocol, &out.Protocol
 		*out = new(string)
@@ -2809,6 +2864,11 @@ func (in *SecurityGroupRuleOutboundRuleParameters) DeepCopyInto(out *SecurityGro
 	if in.PortRange != nil {
 		in, out := &in.PortRange, &out.PortRange
 		*out = new(string)
+		**out = **in
+	}
+	if in.Position != nil {
+		in, out := &in.Position, &out.Position
+		*out = new(float64)
 		**out = **in
 	}
 	if in.Protocol != nil {

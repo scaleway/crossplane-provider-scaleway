@@ -91,6 +91,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
@@ -131,6 +136,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
@@ -272,6 +282,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
@@ -312,6 +327,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
@@ -506,6 +526,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
@@ -546,6 +571,11 @@ spec:
                             Only one of port and port_range should be specified.
                             Computed port range for this rule (e.g: 1-1024, 22-22)
                           type: string
+                        position:
+                          description: |-
+                            Position of the rule. Start at 1 (Rule with the highest priority).
+                            Position of the rule. Start at 1 (Rule with the highest priority)
+                          type: number
                         protocol:
                           description: |-
                             (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.

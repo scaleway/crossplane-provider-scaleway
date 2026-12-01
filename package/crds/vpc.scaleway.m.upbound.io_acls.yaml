@@ -96,8 +96,8 @@ spec:
                           type: string
                         dstPortHigh:
                           description: |-
-                            The ending port of the destination port range to which this rule applies (inclusive).
-                            Ending port of the destination port range to which this rule applies (inclusive)
+                            The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         dstPortLow:
                           description: |-
@@ -116,8 +116,8 @@ spec:
                           type: string
                         srcPortHigh:
                           description: |-
-                            The ending port of the source port range to which this rule applies (inclusive).
-                            Ending port of the source port range to which this rule applies (inclusive)
+                            The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         srcPortLow:
                           description: |-
@@ -263,8 +263,8 @@ spec:
                           type: string
                         dstPortHigh:
                           description: |-
-                            The ending port of the destination port range to which this rule applies (inclusive).
-                            Ending port of the destination port range to which this rule applies (inclusive)
+                            The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         dstPortLow:
                           description: |-
@@ -283,8 +283,8 @@ spec:
                           type: string
                         srcPortHigh:
                           description: |-
-                            The ending port of the source port range to which this rule applies (inclusive).
-                            Ending port of the source port range to which this rule applies (inclusive)
+                            The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         srcPortLow:
                           description: |-
@@ -483,8 +483,8 @@ spec:
                           type: string
                         dstPortHigh:
                           description: |-
-                            The ending port of the destination port range to which this rule applies (inclusive).
-                            Ending port of the destination port range to which this rule applies (inclusive)
+                            The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         dstPortLow:
                           description: |-
@@ -503,8 +503,8 @@ spec:
                           type: string
                         srcPortHigh:
                           description: |-
-                            The ending port of the source port range to which this rule applies (inclusive).
-                            Ending port of the source port range to which this rule applies (inclusive)
+                            The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+                            Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
                           type: number
                         srcPortLow:
                           description: |-

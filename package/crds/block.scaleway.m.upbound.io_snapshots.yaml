@@ -515,6 +515,11 @@ spec:
                       The Scaleway Resource Name (SRN) of the snapshot.
                       The Scaleway Resource Name (SRN) of the snapshot
                     type: string
+                  status:
+                    description: |-
+                      The current status of the snapshot (available, in_use, error, ...).
+                      The current status of the snapshot (available, in_use, error, ...)
+                    type: string
                   tags:
                     description: |-
                       A list of tags to apply to the snapshot.

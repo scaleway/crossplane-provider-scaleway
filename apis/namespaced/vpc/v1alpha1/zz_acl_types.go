@@ -123,8 +123,8 @@ type RulesInitParameters struct {
 	// Destination IP range to which this rule applies (CIDR notation with subnet mask)
 	Destination *string `json:"destination,omitempty" tf:"destination,omitempty"`
 
-	// The ending port of the destination port range to which this rule applies (inclusive).
-	// Ending port of the destination port range to which this rule applies (inclusive)
+	// The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	DstPortHigh *float64 `json:"dstPortHigh,omitempty" tf:"dst_port_high,omitempty"`
 
 	// The starting port of the destination port range to which this rule applies (inclusive).
@@ -139,8 +139,8 @@ type RulesInitParameters struct {
 	// Source IP range to which this rule applies (CIDR notation with subnet mask)
 	Source *string `json:"source,omitempty" tf:"source,omitempty"`
 
-	// The ending port of the source port range to which this rule applies (inclusive).
-	// Ending port of the source port range to which this rule applies (inclusive)
+	// The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	SrcPortHigh *float64 `json:"srcPortHigh,omitempty" tf:"src_port_high,omitempty"`
 
 	// The starting port of the source port range to which this rule applies (inclusive).
@@ -162,8 +162,8 @@ type RulesObservation struct {
 	// Destination IP range to which this rule applies (CIDR notation with subnet mask)
 	Destination *string `json:"destination,omitempty" tf:"destination,omitempty"`
 
-	// The ending port of the destination port range to which this rule applies (inclusive).
-	// Ending port of the destination port range to which this rule applies (inclusive)
+	// The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	DstPortHigh *float64 `json:"dstPortHigh,omitempty" tf:"dst_port_high,omitempty"`
 
 	// The starting port of the destination port range to which this rule applies (inclusive).
@@ -178,8 +178,8 @@ type RulesObservation struct {
 	// Source IP range to which this rule applies (CIDR notation with subnet mask)
 	Source *string `json:"source,omitempty" tf:"source,omitempty"`
 
-	// The ending port of the source port range to which this rule applies (inclusive).
-	// Ending port of the source port range to which this rule applies (inclusive)
+	// The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	SrcPortHigh *float64 `json:"srcPortHigh,omitempty" tf:"src_port_high,omitempty"`
 
 	// The starting port of the source port range to which this rule applies (inclusive).
@@ -204,8 +204,8 @@ type RulesParameters struct {
 	// +kubebuilder:validation:Optional
 	Destination *string `json:"destination,omitempty" tf:"destination,omitempty"`
 
-	// The ending port of the destination port range to which this rule applies (inclusive).
-	// Ending port of the destination port range to which this rule applies (inclusive)
+	// The ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the destination port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	// +kubebuilder:validation:Optional
 	DstPortHigh *float64 `json:"dstPortHigh,omitempty" tf:"dst_port_high,omitempty"`
 
@@ -224,8 +224,8 @@ type RulesParameters struct {
 	// +kubebuilder:validation:Optional
 	Source *string `json:"source,omitempty" tf:"source,omitempty"`
 
-	// The ending port of the source port range to which this rule applies (inclusive).
-	// Ending port of the source port range to which this rule applies (inclusive)
+	// The ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is stored as 0-65535.
+	// Ending port of the source port range to which this rule applies (inclusive). A 0-0 range matches all ports and is returned as 0-65535
 	// +kubebuilder:validation:Optional
 	SrcPortHigh *float64 `json:"srcPortHigh,omitempty" tf:"src_port_high,omitempty"`
 
