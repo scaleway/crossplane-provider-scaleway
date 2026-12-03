@@ -18,7 +18,7 @@ spec:
       dstPortLow: 80
       protocol: TCP
       source: 0.0.0.0/0
-      srcPortHigh: 0
+      srcPortHigh: 65535
       srcPortLow: 0
     vpcIdSelector:
       matchLabels:

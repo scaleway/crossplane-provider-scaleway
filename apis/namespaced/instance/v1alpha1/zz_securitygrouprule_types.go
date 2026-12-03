@@ -38,6 +38,10 @@ type SecurityGroupRuleInboundRuleInitParameters struct {
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
 
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
+
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
 	Protocol *string `json:"protocol,omitempty" tf:"protocol,omitempty"`
@@ -66,6 +70,10 @@ type SecurityGroupRuleInboundRuleObservation struct {
 	// Only one of port and port_range should be specified.
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
+
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
 
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
@@ -100,6 +108,11 @@ type SecurityGroupRuleInboundRuleParameters struct {
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	// +kubebuilder:validation:Optional
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
+
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	// +kubebuilder:validation:Optional
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
 
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
@@ -173,6 +186,10 @@ type SecurityGroupRuleOutboundRuleInitParameters struct {
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
 
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
+
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
 	Protocol *string `json:"protocol,omitempty" tf:"protocol,omitempty"`
@@ -201,6 +218,10 @@ type SecurityGroupRuleOutboundRuleObservation struct {
 	// Only one of port and port_range should be specified.
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
+
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
 
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
@@ -235,6 +256,11 @@ type SecurityGroupRuleOutboundRuleParameters struct {
 	// Computed port range for this rule (e.g: 1-1024, 22-22)
 	// +kubebuilder:validation:Optional
 	PortRange *string `json:"portRange,omitempty" tf:"port_range,omitempty"`
+
+	// Position of the rule. Start at 1 (Rule with the highest priority).
+	// Position of the rule. Start at 1 (Rule with the highest priority)
+	// +kubebuilder:validation:Optional
+	Position *float64 `json:"position,omitempty" tf:"position,omitempty"`
 
 	// (Defaults to TCP) The protocol this rule apply to. Possible values are: TCP, UDP, ICMP or ANY.
 	// Protocol for this rule (TCP, UDP, ICMP or ANY)
