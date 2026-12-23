@@ -11,6 +11,7 @@ import (
 	"github.com/crossplane/crossplane-runtime/v2/pkg/reconciler/providerconfig"
 	"github.com/crossplane/crossplane-runtime/v2/pkg/resource"
 	"github.com/crossplane/upjet/v2/pkg/controller"
+	"github.com/pkg/errors"
 
 	"github.com/scaleway/crossplane-provider-scaleway/apis/namespaced/v1beta1"
 )
@@ -61,6 +62,21 @@ func setupClusterProviderConfig(mgr ctrl.Manager, o controller.Options) error {
 		Complete(providerconfig.NewReconciler(mgr, of,
 			providerconfig.WithLogger(o.Logger.WithValues("controller", name)),
 			providerconfig.WithRecorder(event.NewAPIRecorder(mgr.GetEventRecorderFor(name)))))
+}
+
+// SetupWebhookWithManager registers conversion webhooks for the ProviderConfig kinds.
+func SetupWebhookWithManager(mgr ctrl.Manager) error {
+	if err := ctrl.NewWebhookManagedBy(mgr, &v1beta1.ProviderConfig{}).
+		Complete(); err != nil {
+		return errors.Wrap(err, "cannot register webhook for the kind v1beta1.ProviderConfig")
+	}
+
+	if err := ctrl.NewWebhookManagedBy(mgr, &v1beta1.ClusterProviderConfig{}).
+		Complete(); err != nil {
+		return errors.Wrap(err, "cannot register webhook for the kind v1beta1.ClusterProviderConfig")
+	}
+
+	return nil
 }
 
 // SetupGated adds controllers that reconcile ProviderConfigs and ClusterProviderConfigs
