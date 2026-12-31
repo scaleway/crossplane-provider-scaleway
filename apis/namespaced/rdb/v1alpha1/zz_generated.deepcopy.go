@@ -1903,6 +1903,11 @@ func (in *PrivateNetworkInitParameters) DeepCopyInto(out *PrivateNetworkInitPara
 		*out = new(string)
 		**out = **in
 	}
+	if in.Index != nil {
+		in, out := &in.Index, &out.Index
+		*out = new(string)
+		**out = **in
+	}
 	if in.PnID != nil {
 		in, out := &in.PnID, &out.PnID
 		*out = new(string)
@@ -1968,6 +1973,11 @@ func (in *PrivateNetworkObservation) DeepCopyInto(out *PrivateNetworkObservation
 		*out = new(string)
 		**out = **in
 	}
+	if in.Index != nil {
+		in, out := &in.Index, &out.Index
+		*out = new(string)
+		**out = **in
+	}
 	if in.Name != nil {
 		in, out := &in.Name, &out.Name
 		*out = new(string)
@@ -2010,6 +2020,11 @@ func (in *PrivateNetworkParameters) DeepCopyInto(out *PrivateNetworkParameters) 
 	}
 	if in.IPNet != nil {
 		in, out := &in.IPNet, &out.IPNet
+		*out = new(string)
+		**out = **in
+	}
+	if in.Index != nil {
+		in, out := &in.Index, &out.Index
 		*out = new(string)
 		**out = **in
 	}
