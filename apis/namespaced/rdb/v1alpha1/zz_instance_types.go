@@ -88,6 +88,8 @@ type InstanceInitParameters struct {
 
 	// List of Private Networks endpoints of the Database Instance.
 	// List of private network to expose your database instance
+	// +listType=map
+	// +listMapKey=index
 	PrivateNetwork []PrivateNetworkInitParameters `json:"privateNetwork,omitempty" tf:"private_network,omitempty"`
 
 	// (Defaults to provider project_id) The ID of the project the Database
@@ -357,6 +359,8 @@ type InstanceParameters struct {
 	// List of Private Networks endpoints of the Database Instance.
 	// List of private network to expose your database instance
 	// +kubebuilder:validation:Optional
+	// +listType=map
+	// +listMapKey=index
 	PrivateNetwork []PrivateNetworkParameters `json:"privateNetwork,omitempty" tf:"private_network,omitempty"`
 
 	// (Defaults to provider project_id) The ID of the project the Database
@@ -533,6 +537,10 @@ type PrivateNetworkInitParameters struct {
 	// The IP with the given mask within the private subnet
 	IPNet *string `json:"ipNet,omitempty" tf:"ip_net,omitempty"`
 
+	// This is an injected field with a default value for being able to merge items of the parent object list.
+	// +kubebuilder:default:="0"
+	Index *string `json:"index,omitempty" tf:"-"`
+
 	// The ID of the Private Network.
 	// The private network ID
 	// +crossplane:generate:reference:type=github.com/scaleway/crossplane-provider-scaleway/apis/namespaced/vpc/v1alpha1.PrivateNetwork
@@ -576,6 +584,9 @@ type PrivateNetworkObservation struct {
 	// The IP with the given mask within the private subnet
 	IPNet *string `json:"ipNet,omitempty" tf:"ip_net,omitempty"`
 
+	// This is an injected field with a default value for being able to merge items of the parent object list.
+	Index *string `json:"index,omitempty" tf:"-"`
+
 	// The name of the Database Instance.
 	// The name of your private service
 	Name *string `json:"name,omitempty" tf:"name,omitempty"`
@@ -603,6 +614,11 @@ type PrivateNetworkParameters struct {
 	// The IP with the given mask within the private subnet
 	// +kubebuilder:validation:Optional
 	IPNet *string `json:"ipNet,omitempty" tf:"ip_net,omitempty"`
+
+	// This is an injected field with a default value for being able to merge items of the parent object list.
+	// +kubebuilder:validation:Optional
+	// +kubebuilder:default:="0"
+	Index *string `json:"index" tf:"-"`
 
 	// The ID of the Private Network.
 	// The private network ID

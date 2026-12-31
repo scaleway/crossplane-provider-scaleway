@@ -55,6 +55,20 @@ func Configure(p *config.Provider) {
 		r.References["private_network.pn_id"] = config.Reference{
 			TerraformName: "scaleway_vpc_private_network",
 		}
+
+		// Without it the list is atomic: a server-side apply that only sets
+		// pnIdRef removes the pnId resolved by the provider.
+		r.ServerSideApplyMergeStrategies["private_network"] = config.MergeStrategy{
+			ListMergeStrategy: config.ListMergeStrategy{
+				MergeStrategy: config.ListTypeMap,
+				ListMapKeys: config.ListMapKeys{
+					InjectedKey: config.InjectedKey{
+						Key:          "index",
+						DefaultValue: `"0"`,
+					},
+				},
+			},
+		}
 	})
 
 	p.AddResourceConfigurator("scaleway_rdb_privilege", func(r *config.Resource) {
